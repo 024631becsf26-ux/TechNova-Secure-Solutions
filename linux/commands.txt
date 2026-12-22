@@ -1,0 +1,9 @@
+TechNova Linux Server Setup
+
+1. Create staff, dev and guest folders.
+2. Create staff, dev and guest groups.
+3. Create users and assign groups.
+4. Set folder permissions.
+5. Create system report Bash script.
+6. Install and configure Nginx.
+7. Test the hosted website.
