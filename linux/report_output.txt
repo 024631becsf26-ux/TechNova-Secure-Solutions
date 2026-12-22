@@ -1,0 +1,13 @@
+TECHNOVA SERVER REPORT
+Date:
+Wed Dec 23 02:50:08 PKT 2026
+Hostname:
+DESKTOP-TPVH3BK
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  3.1G  953G   1% /
+Technova Directories:
+total 12
+drwxrwx--- 2 root developers 4096 Dec 23 00:07 dev
+drwxr-x--- 2 root guests     4096 Dec 23 00:07 guest
+drwxrwx--- 2 root staff      4096 Dec 23 00:07 staff

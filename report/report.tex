@@ -1,0 +1,52 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{float}
+
+\title{TechNova Secure Solutions}
+\author{Project Team}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+TechNova Secure Solutions is a project designed to create a secure and organized IT environment. It includes hardware planning, network design, website development, Linux administration, log analysis, and security documentation.
+
+\section{Hardware and Operating System Planning}
+The project uses a Lenovo ThinkPad L380 with an Intel Core i5 processor, 8GB RAM, and a 239GB SSD. Windows 11 Pro is installed, and Ubuntu is used through WSL for Linux tasks.
+
+\section{Network Design}
+A star topology was designed using a Cisco 2960 switch. Three network segments were planned for Staff, Developers, and Guests using VLSM subnetting.
+
+\section{Website Development}
+A responsive website was developed using HTML, CSS, and JavaScript. It includes About, Services, and Contact sections with basic form validation.
+
+\section{Linux Administration}
+Ubuntu was used to configure Nginx, create directories, manage user groups, and apply directory permissions. The website was also hosted locally through Nginx.
+
+\section{Login Log Analysis}
+Python and Pandas were used to analyze the authentication log file.
+
+The dataset contained:
+\begin{itemize}
+\item Total records: 451
+\item Successful logins: 293
+\item Failed logins: 158
+\end{itemize}
+
+Five IP addresses met the selected threshold of five or more failed attempts and were flagged for review.
+
+\section{Security Documentation}
+A security plan and incident response plan were created to explain security risks, access control, incident reporting, containment, and recovery.
+
+\section{Conclusion}
+The TechNova project demonstrates practical skills in hardware planning, networking, website development, Linux administration, Python log analysis, and cybersecurity documentation.
+
+\end{document}
