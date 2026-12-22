@@ -49,3 +49,12 @@ The incident, actions taken, and lessons learned are recorded for future improve
 5. Conclusion
 
 A clear incident response plan helps TechNova respond to security problems in an organized way. Regular monitoring and employee awareness can reduce security risks.
+## Post-Incident Review
+
+After an incident is resolved:
+
+- Review how the incident occurred.
+- Identify weaknesses in existing security controls.
+- Record the actions taken by the IT team.
+- Update security policies where necessary.
+- Provide awareness training to employees.
