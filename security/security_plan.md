@@ -45,3 +45,10 @@ If a security incident occurs:
 6. Conclusion
 
 A proper security plan helps TechNova protect its data, systems, and employees. Regular monitoring, employee awareness, and updated security controls are important for maintaining a secure environment.
+## Password and Account Security
+
+- Employees must use strong and unique passwords.
+- Multi-factor authentication should be enabled.
+- Default passwords must be changed.
+- User accounts should be reviewed regularly.
+- Unused accounts should be disabled.
