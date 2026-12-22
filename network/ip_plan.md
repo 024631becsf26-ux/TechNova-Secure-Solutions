@@ -74,3 +74,11 @@ Disadvantage: If the central switch fails, communication between connected devic
 
 - Straight-through Ethernet cable: Used to connect PCs and servers to the switch because these are different types of devices.
 - Ethernet cable: Used for wired network communication between devices.
+
+## Network Security Recommendations
+
+1. Use strong passwords for network devices.
+2. Keep guest network access separate from staff resources.
+3. Monitor network activity regularly.
+4. Update network devices to fix security issues.
+5. Allow access only to authorized users.
